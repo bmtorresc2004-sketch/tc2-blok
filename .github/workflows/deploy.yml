@@ -17,8 +17,10 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Build Astro
+      -       - name: Build Astro
         uses: withastro/action@v3
+        with:
+          node-version: 24
 
   deploy:
     needs: build
